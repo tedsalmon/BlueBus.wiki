@@ -18,5 +18,7 @@ Next, open PuTTY and configure it for Serial communication with the port number 
 ![PuTTY](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/2_putty.png)
 ![BlueBus CLI](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/3_cli.png)
 
-Once connected, move the command prompt window next to PuTTY. Type in `REBOOT` (cap sensitive) and in PuTTY and hit enter. Immediately **close PuTTY** and switch to the command prompt window and hit enter. The firmware update process should begin.
+Once connected, move the command prompt window next to PuTTY. Type in `BOOTLOADER` (cap sensitive) and in PuTTY and hit enter. 
+
+Now **close PuTTY** and switch to the command prompt window and hit enter. The firmware update process should begin and the device will automatically boot afterwards.
 
