@@ -2,7 +2,7 @@
 
 Button 1: Play / Pause
 
-Button 2: Unknown
+Button 2: Toggle Metadata Display
 
 Button 3: Not Mapped
 
