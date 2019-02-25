@@ -9,7 +9,7 @@ Button 3: Not Mapped
 Button 4: Not Mapped
 
 Button 5: Shows BT device name (* = connected). Multiple presses scrolls through the PDL. Hitting the SCAN 
-button will close the active connection and open one with the 
+button will close the active connection and open one with the selected device.
 
 Button 6: Pairing on / off
 
