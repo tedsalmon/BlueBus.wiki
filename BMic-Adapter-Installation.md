@@ -14,7 +14,7 @@ Bottom Left: Connection to OE Microphone
 
 # Installation
 
-1. The first step is to carefully remove the sunroof control panel and locate the Homelink Adapter (white connector) and Microphone connector (Block connector) from the harness. Now, ensure that the connector pins are facing up and that the keyways (the "leg") on both connectors are towards the bottom of their respective connectors and connect them. See the image below for a visualization.
+1. The first step is to carefully remove the sunroof control panel and locate the Homelink Adapter (white connector) and Microphone connector (black connector) from the harness. Now, ensure that the connector pins are facing up and that the keyways (the "leg") on both connectors are towards the bottom of their respective connectors and connect them. See the image below for a visualization.
 
     ![Board Connections](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/bmic_install/bmic_install_1.jpg)
 
