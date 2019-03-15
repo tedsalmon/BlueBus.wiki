@@ -40,7 +40,7 @@ Please note that I have not had a chance to verify that this is correct, but per
 
 ![54 Pin Connector](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/bmic_install/bmic_install_6.jpg)
 
-On the E46, TIS indicates that pins 1 and 19 are the Microphone. 1 being negative and 19 being positive. If connecting to a BlueBus unit, you'll want to wire the negative to the top mic pin and the positive to the lower mic pin.
+On the E46, TIS indicates that pins 1 and 19 are the Microphone. 1 being positive and 19 being negative. If connecting to a BlueBus unit, you'll want to wire the negative to the top mic pin and the positive to the lower mic pin.
 
 Pins 1 and 19 are on the left hand side of the connector:
 ![X13599](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/bmic_install/bmic_install_7.jpg)
