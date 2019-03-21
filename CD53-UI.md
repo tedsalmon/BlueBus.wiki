@@ -2,14 +2,13 @@
 
 Button 1: Play / Pause
 
-Button 2: Toggle Metadata Display
+Button 2: Toggle Metadata Display / "Ok" button while in a menu
 
 Button 3: Not Mapped
 
-Button 4: Not Mapped
+Button 4: Settings Mode - Use "Ok" button to alter a given setting and save it, and the Arrow keys to scroll through different settings and options.
 
-Button 5: Shows BT device name (* = connected). Multiple presses scrolls through the PDL. Hitting the SCAN 
-button will close the active connection and open one with the selected device.
+Button 5: Shows BT device name (* = connected). Using the arrow keys, you can scroll through the PDL. Hitting the "Ok" button will close the active connection and open one with the selected device.
 
 Button 6: Pairing on / off
 
@@ -34,6 +33,8 @@ Right triangle: Next track
 
 
 ### Notes:
+
+* Altering the HFP (Hands-Free Calling Protocol) configuration will result in the BC127 module rebooting, which will cause a temporary loss of connectivity.
 
 * BlueBus will automatically pause the music source when the radio is turned off
 
