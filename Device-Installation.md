@@ -6,5 +6,5 @@ Device installation is straight forward. Simply find the three and six pin conne
 
 The top connector is audio and the bottom is power, ground and IBus. The 3-pin connector should be oriented as shown, with the brown (#1) pin towards the top. Installing the three pin connector the wrong way will pull the IBus low and cause your car to act strangely (the Radio won't come on or may display -DISABLED- on the screen).
 
-I fully connected unit (non-DSP) should look like this:
+A fully connected unit (non-DSP) should look like this:
 ![Done](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/blusbus_install_3_done.jpg)
