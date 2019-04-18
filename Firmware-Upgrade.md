@@ -1,11 +1,11 @@
-Upgrading the firmware on the device is fairly simple. First, download the [Windows version of the tool found here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader.exe), (or the macOS version here)[https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader] and the lastest firmware version [from here](https://raw.githubusercontent.com/tedsalmon/BlueBus/master/releases/firmware/bluebus_1_0_6.hex). Do note that you may need to hit Ctrl + S to save the file. I also recommend downloading PuTTy [from here.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
+Upgrading the firmware on the device is fairly simple. First, download the [Windows version of the tool found here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader.exe), [or the macOS version here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader) and the latest firmware version [from here](https://raw.githubusercontent.com/tedsalmon/BlueBus/master/releases/firmware/bluebus_1_0_6.hex). Do note that you may need to hit Ctrl + S to save the file. I also recommend downloading PuTTy [from here.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
 
 You will need to plug your BlueBus into your computer and let Windows install the drivers. After that, you will need to right-click on Computer > Manage > Device Manager and look for the COM port number, as pictured below.
 ![Devmgmt](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/1_devmgmt.png)
 
 Note this COM port number as we will need it going forward.
 
-Next, place the firmware you want and the bootloader.exe file in the same folder and open a command prompt in that folder (you may need to `cd` into that folder). Type in the following command, making sure to replace `x` with the appropriate values but DO NOT hit enter yet!
+Next, place the firmware you want and the bootloader file in the same folder and open a command prompt in that folder (you may need to `cd` into that folder). Type in the following command, making sure to replace `x` with the appropriate values but DO NOT hit enter yet!
 
 ```
 bootloader.exe --port COMx --firmware bluebus_x_x_x.hex
