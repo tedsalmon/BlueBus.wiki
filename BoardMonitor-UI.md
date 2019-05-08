@@ -17,9 +17,13 @@ This menu is used to pair a new device or connect to another device in the car.
 ### Settings Menu
 * HFP - Enable / Disable the Hands-Free Protocol so that calls are or are not directed to the BlueBus.
 
-* Metadata - Not currently implemented
+* Metadata - "Party" will scroll the active metadata in the large field one character at a time. "Chunk" will display the metadata 9 characters at a time, similar to RDS.
 
 * Autoplay - Automatically play back the last media that the paired device was playing
+
+* Car - The type of car you have the unit installed in. It is crucial that this be set correctly, otherwise the "Blinkers" may not work as desired.
+
+* OT Blinkers: One-touch / Comfort blinkers. These can be set to 3 or 5 blinks, or left at the vehicle default of 1.
 
 * Reset PDL - Unpairs all devices that the BlueBus has paired with
 
