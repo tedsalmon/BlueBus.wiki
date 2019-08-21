@@ -55,7 +55,7 @@ Closely inspect the six pin connector provided to find the number guides (1, 3, 
 
 I have done my best to ensure that the table below is accurate for all vehicles, but you should really check [TIS](https://www.newtis.info/tisv2/a/en/) to ensure that I'm right.
 
-**WARNING: If any of the wires removed from the 54 pin connector are either: All Brown (Ground), Thick Red mixed with another color (12v), or Wire and red with yellow specks (IBus), _YOU HAVE THE WRONG WIRE_**. All the wires you'll be removing are passive signals that carry no current, so they will all be 22 AWG or so. If you're doubting yourself, send me a picture of your connector once it has been populated but before plugging it into the BlueBus.
+**WARNING: If any of the wires removed from the 54 pin connector are either: All Brown (Ground), Thick Red mixed with another color (12v), or Wire and red with yellow specks (IBus), _YOU HAVE THE WRONG WIRE_**. All the wires you'll be removing are passive signals that carry no current, so they will all be 24 AWG or so. If you're doubting yourself, send me a picture of your connector once it has been populated but before plugging it into the BlueBus.
 
 | TCU | BlueBus | Signal                   |
 |-----|---------|--------------------------|
