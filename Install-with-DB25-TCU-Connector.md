@@ -7,7 +7,7 @@
 
 [Jumpers on Blue SES connector (X10390)](https://www.newtis.info/tisv2/a/en/e39-m5-lim/WBmmroF):
 
-23 (TEL ON input) -> 18 (TEL ON Output)
+23 (TEL On input) -> 18 (TEL On Output)
 
 8 (Mic- input) -> 10 (Mic- Output)
 
