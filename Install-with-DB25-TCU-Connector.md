@@ -12,3 +12,7 @@
 8 (Mic- input) -> 10 (Mic- Output)
 
 9 (Mic+ input) -> 11 (Mic+ Output)
+
+25 (TEL NF- input) -> 12 (TEL NF- Output)
+
+26 (TEL NF+ input) -> 13 (TEL NF+ Output)
