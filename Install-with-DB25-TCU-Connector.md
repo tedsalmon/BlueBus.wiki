@@ -11,4 +11,4 @@
 
 8 (Mic- input) -> 10 (Mic- Output)
 
-9 (Mic- input) -> 11 (Mic- Output)
+9 (Mic+ input) -> 11 (Mic+ Output)
