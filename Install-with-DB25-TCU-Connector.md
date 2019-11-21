@@ -1,3 +1,7 @@
+# Foreword
+
+Please note that a plug and play solution is coming!
+
 # E38 / E39
 [Jumpers under center arm rest (Eject Box X4545)](https://www.newtis.info/tisv2/a/en/e39-m5-lim/UmGJBYp):
 
