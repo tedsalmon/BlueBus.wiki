@@ -1,68 +1,39 @@
-Upgrading the firmware on the device is fairly simple. First, download the [Windows version of the tool found here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader_x64.exe), or [the Windows XP version of the tool found here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader.exe) [or the macOS version here](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/bootloader). Do note that you may need to hit Ctrl + S to save the file. I also recommend downloading PuTTy [from here.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
+Upgrading the firmware on the device is fairly simple. First, download the firmware upgrade tool, available for [Windows (64-bit only, so no XP)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool.exe),
+[macOS (64-Bit)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_macos), and [Linux](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_tool_linux).
 
-# Windows
-
-You will need to plug your BlueBus into your computer and let Windows install the drivers. After that, you will need to right-click on Computer > Manage > Device Manager and look for the COM port number, as pictured below.
-![Devmgmt](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/1_devmgmt.png)
-
-Note this COM port number as we will need it going forward.
-
-Next, place the firmware you want and the bootloader file in the same folder and open a command prompt in that folder (you may need to `cd` into that folder). Type in the following command, making sure to replace `x` with the appropriate values but DO NOT hit enter yet!
-
+# macOS / Linux First Run
+If this is the first time you're running the firmware tool on macOS or Linux, you
+will need to issue the following command in Terminal, where xxx is either
+`_linux` or `_macos`
 ```
-bootloader.exe --port COMx --firmware bluebus_x_x_x.hex
+ chmod +x ~/Downloads/BlueBus_Firmware_Tool_xxxxxx
 ```
 
-Once there, place the command prompt window to the side (but do not minimize it).
+# Upgrade Process
 
-Next, open PuTTY and configure it for Serial communication with the port number previously noted in Serial Line field and `115200` as the speed. See below.
+First, plug the BlueBus into your machine and open the firmware tool. Ensure
+you have a firmware .hex file available to upload to the BlueBus.
 
-![PuTTY](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/2_putty.png)
-![BlueBus CLI](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/3_cli.png)
+Let the firmware tool load up and then select the BlueBus COM port / device path
+from the selection dropdown. If you have multiple options, unplug the BlueBus and
+refresh the list, the one that is no longer there will be the one to select
+once you plug the BlueBus back in.
 
-Once connected, move the command prompt window next to PuTTY. Type in `BOOTLOADER` (cap sensitive) and in PuTTY and hit enter. 
+![Select Device and Prepare Firmware Upgrade](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/firmware_tool/Firmware_Tool_2.png)
 
-Now **close PuTTY** and switch to the command prompt window and hit enter. The firmware update process should begin and the device will automatically boot afterwards.
+Let the tool report that it's connected, then click "Select firmware file..." and
+browse to the hex file.
 
-# macOS
+![Select Firmware File](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/firmware_tool/Firmware_Tool_3.png)
 
-## First time only, after downloading the bootloader software linked above:
+Once the hex file has been verified, click "Flash firmware"
 
-1. Open Terminal
-1. Run:
-```
- chmod +x ~/Downloads/bootloader
-```
+![Ready To Flash](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/firmware_tool/Firmware_Tool_4.png)
 
-## Upgrade Process
+The firmware will begin flashing
 
-First, plug the BlueBus into your machine and open `Terminal`. In Terminal, issue the following command to get the port for the BlueBus:
+![Flashing](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/firmware_tool/Firmware_Tool_5.png)
 
-```
-ls /dev/tty.usbserial-*
-```
+Once the tool reports "Flash Complete" and the lights on the BlueBus stop blinking, you're done!
 
-This should return one item. Make a note of the full path (copy it).
-
-Now, run:
-```
-screen /dev/tty.usbserial-xxxxx 115200
-```
-
-Replace `/dev/tty.usbserial-xxxxx` with the actual full path you just copied.
-
-In the new screen, hit enter and you should see the BlueBus version string.
-
-Type in: `bootloader` and then hit enter.
-
-Now, hit: `Ctrl + a` then `k` and when you see it prompt at the very bottom, hit `y`. That will exit screen back to the Terminal you were in.
-
-Finally, ensure the LED on the BlueBus is blinking (signifying it is ready to receive firmware).
-
-Now, run:
-
-```
-~/Downloads/bootloader --port /dev/tty.usbserial-xxxxx --firmware ~/Downloads/bluebus_x_x_x.hex`
-```
-
-Replace `/dev/tty.usbserial-xxxxx` with the path you copied before and `bluebus_x_x_x.hex` with the right file name.
+![Completed](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/firmware_tool/Firmware_Tool_6.png)
