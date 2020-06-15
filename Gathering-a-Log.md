@@ -17,7 +17,7 @@ Replace `/dev/tty.usbserial-xxxxx` with the actual full path you just copied.
 
 In the new screen, hit enter and you should see the BlueBus version string.
 
-Type in `set ibus log on` and `set bt log on` to ensure we are logging all debug info.
+Type in `set log ibys on` and `set log bt on` to ensure we are logging all debug info.
 
 Now, return to the cabin and perform whatever action you wish to log. 
 
