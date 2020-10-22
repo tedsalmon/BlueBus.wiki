@@ -17,11 +17,26 @@ Replace `/dev/tty.usbserial-xxxxx` with the actual full path you just copied.
 
 In the new screen, hit enter and you should see the BlueBus version string.
 
-Type in `set log ibus on` and `set log bt on` to ensure we are logging all debug info.
+Type in the following commands (each terminated with a press of the enter key) to ensure we are logging all debug info:
+
+```
+set log ibus on
+set log bt on
+set log sys on
+```
 
 Now, return to the cabin and perform whatever action you wish to log. 
 
-When finished, come back to the laptop and hit `Ctrl + a` then `k` and when you see it prompt at the very bottom, hit `y`. That will exit screen back to the Terminal you were in.
+When finished, come back to the laptop and run the following commands:
+Type in the following commands (each terminated with a press of the enter key) to ensure we are logging all debug info:
+
+```
+set log ibus off
+set log bt off
+set log sys off
+```
+
+Then, hit `Ctrl + a` then `k` and when you see it prompt at the very bottom, hit `y`. That will exit screen back to the Terminal you were in.
 
 Close Terminal and send `screenlog.0` from your Downloads folder via email. **Ensure that you delete the file afterwards**!
 
