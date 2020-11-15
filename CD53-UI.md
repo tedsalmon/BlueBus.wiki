@@ -2,9 +2,9 @@
 
 Button 1: Play / Pause
 
-Button 2: Toggle Metadata Display / "Ok" button while in a menu
+Button 2: Toggle Metadata Display / "Ok" / "Edit" button while in a menu
 
-Button 3: Not Mapped
+Button 3: Answer Call / End Call while on a call
 
 Button 4: Settings Mode - Use "Ok" button to alter a given setting and save it, and the Arrow keys to scroll through different settings and options.
 
