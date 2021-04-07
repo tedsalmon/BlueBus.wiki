@@ -125,3 +125,22 @@ To exit the screen hit `Ctrl + a` then `k` and when you see it prompt at the ver
 
 Close Terminal and send `screenlog.0` from your working directory folder via email. **Ensure that you delete the file afterwards**!
 
+# Troubleshooting
+If you are not able to type into `PuTTY`, you're not seeing any "COM" ports, or if macOS is complaining that the "File does not exist", please read below.
+
+## macOS
+1. Try another cable. Many USB Micro-B cables are "Charge only", meaning that the data lines are missing, making it useless for data communcation.
+
+1. If your BlueBus has Phillips screws on top, slightly loosen them off so you can better seat the USB cable.
+
+## Windows
+1. Try another cable. Many USB Micro-B cables are "Charge only", meaning that the data lines are missing, making it useless for data communcation.
+
+1. If your BlueBus has Phillips screws on top, slightly loosen them off so you can better seat the USB cable.
+
+1. Check the Device Manager
+    1. Windows 10: Right Click the "Start" menu button > Device Manager
+    1. All other versions: Hold the "Windows Key" on the keyboard then hit `r`. In the box that pops up, enter `devmgmt.msc` and hit enter
+    1. Disconnect the BlueBus and reconnect it. If the screen DOES NOT refresh itself, then there is an issue with the USB cable.
+    1. If the screen does refresh, look for any entry that might say `FT232R` or `USB Serial Converter`. If you see either of these entries, you need to [download and install the drivers](https://ftdichip.com/drivers/vcp-drivers/). I recommend the "setup executable" linked for Windows.
+    1. After installing the drivers, reboot and try again.

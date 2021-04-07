@@ -1,4 +1,4 @@
-### Playback / UI Control:
+# Playback / UI Control:
 
 Left triangle: Last Track
 
@@ -8,27 +8,40 @@ Left and right Triangle: Play/Pause
 
 ![Display Button](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/dispbutton.jpg) - Enable BlueBus menu
 
-### Dashboard Menu
-The dashboard menu displays the currently playing song meta data.
+# Dashboard Menu
+The dashboard menu displays the currently playing song metadata. Use a tap of the right knob on the board monitor to exit this menu.
 
-### Device Selection Menu
-This menu is used to pair a new device or connect to another device in the car.
+# Devices Menu
+This menu is used to pair a new device or connect to another previously paired device.
 
-### Settings Menu
-* HFP - Enable / Disable the Hands-Free Protocol so that calls are or are not directed to the BlueBus.
+# Settings Menu
 
-* Metadata - "Party" will scroll the active metadata in the large field one character at a time. "Chunk" will display the metadata 9 characters at a time, similar to RDS.
+## Audio
+* Autoplay: Begin playback as soon as the bluetooth device connects. Default: Off
+* Volume: Set the gain of the BlueBus analog audio. Please note that the higher you go, the more "clipping/distortion" you may experience. Please also note that this does not apply to users making use of the digital audio output on the BlueBus. Default: -10dB
+* DSP: If your vehicle is equipped with the DSP Amplifier, select weather to use the digital or analog input (coaxial or six -pin connector). Default: Analog
 
-* Autoplay - Automatically play back the last media that the paired device was playing
+## Comfort
+Locks: Lock the doors at 10km/h, 20km/h or do not lock them at all. Default: Off
+Unlock: Unlock the doors when the engine is shut off (Pos 1), or when the key is to be removed (pos 0). Default: Off
+Blinkers: Set how many blinks you would like when using one-touch blinkers. Default: 1
+Vehicle: The vehicle type. Largely irrelevant.
 
-* Car - The type of car you have the unit installed in. It is crucial that this be set correctly, otherwise the "Blinkers" may not work as desired.
 
-* OT Blinkers: One-touch / Comfort blinkers. These can be set to 3 or 5 blinks, or left at the vehicle default of 1.
+## Calling
+* Handsfree: Enable / Disable Calling. Note that this will also disable the connectivity LEDs. Default: On
+* Mic Bias: Enable / Disable the microphone D/C bias voltage generator. This should generally be left on at all time. Default: On
+* Mic Gain: The gain of the microphone audio. The lower the number, the less sensitive the microphone will be. Default: -23dB
 
-* Reset PDL - Unpairs all devices that the BlueBus has paired with
+## UI
+* Menu: Which menus should be defaulted to, the main menu or dashboard.
+* Metadata: Display the metadata in the main area, where "Bluetooth" is displayed. Chunked: Scroll in the same manner as FM radio data, Party: Scroll letter by letter, Off: Display "Bluetooth" at all times.
+* Temps: Display the temperatures in the headers in Celsius.
+* Lang: The UI language
+
 
 ### Notes:
-* If you keep getting thrown back to the previous nav screen when using BlueBus after 8 seconds, please ensure you're using the Display button (![Display Button](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/dispbutton.jpg)) to enable the BlueBus menu.
+* If you keep getting thrown back to the main navigation menu when using BlueBus after 8 seconds, please ensure you're using the Display button (![Display Button](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/dispbutton.jpg)) to enable the BlueBus menu.
 
 * BlueBus will automatically pause the music source when the radio is turned off
 
