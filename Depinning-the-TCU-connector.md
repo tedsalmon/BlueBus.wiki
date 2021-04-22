@@ -1,9 +1,5 @@
 # Preface
-As of Revision C of the BlueBus, provisions have been added to allow you to use the unit as a TCU emulator. This means that you can take phone calls in any radio state, even if it's off, and it will automatically pause playback to allow you to take the call. 
-
-Over the course of models and years, BMW used two different TCU connectors. The first is a 25 pin DB connector that looks like an old printer cable. This is found in many older vehicles, such as the E38/E39.
-
-The other connector used was a black 54 pin connector, which was found in late model E39s, E46s, and the Z4. Unfortunately, the header side of the connector is NLA, so we must depin the existing wiring and place them in a connector that the BlueBus can accept. This guide will show you how to accomplish that.
+This guide will walk you through removing the requisite wires from your TCU adapter in order to make use of the "depin adapter". This process is intended for those who are comfortable with wiring and do not want to use a BlueBus plug and play telephone adapter.
 
 The 54 pin connector will always be found in the trunk, and will usually be on the left hand side of the vehicle with all the other I.C.E. Go ahead and locate the connector first.
 
