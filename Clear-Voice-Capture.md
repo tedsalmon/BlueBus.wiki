@@ -1,3 +1,7 @@
+# !IMPORTANT!
+**If the tool reports that it is "Working" for more than 30 seconds, please plug it back into the vehicle and try again.**
+
+# Preface
 Clear voice capture is a Qualcomm-owned proprietary algorithm that cancels echo and noise picked up by the microphone in the vehicle. If your BlueBus did not come with the cVc license installed, or you want to make sure it is enabled, then this tool is for you.
 
 It is avaiable for [Windows (64-bit only, so no XP)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_CVC_Tool.exe),
