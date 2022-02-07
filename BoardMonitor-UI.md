@@ -16,28 +16,52 @@ This menu is used to pair a new device or connect to another previously paired d
 
 # Settings Menu
 
+## About
+FW: Current firmware (Software) version
+
+Built: Week and year the unit was provisioned
+
+S/N: Serial Number, starting from 1
+
 ## Audio
 * Autoplay: Begin playback as soon as the bluetooth device connects. Default: Off
-* Volume: Set the gain of the BlueBus analog audio. Please note that the higher you go, the more "clipping/distortion" you may experience. Please also note that this does not apply to users making use of the digital audio output on the BlueBus. Default: -10dB
+
+* Volume: Set the gain of the BlueBus analog audio. Please note that the higher you go, the more "clipping/distortion" you may experience. 
+ Please also note that this does not apply to users making use of the digital audio output on the BlueBus. Default: -10dB
+
 * DSP: If your vehicle is equipped with the DSP Amplifier, select weather to use the digital or analog input (coaxial or six -pin connector). Default: Analog
+
+* Vol. Mgmt. (Automatic Volume Management): Automatically set the phones volume to the recommended level of maximum. Default: Off
+
+* Vol. Rev (Volume in Reverse Management): Automatically Lower the Volume in Reverse Gear. Default: Off
 
 ## Comfort
 Locks: Lock the doors at 10km/h, 20km/h or do not lock them at all. Default: Off
+
 Unlock: Unlock the doors when the engine is shut off (Pos 1), or when the key is to be removed (pos 0). Default: Off
+
 Blinkers: Set how many blinks you would like when using one-touch blinkers. Default: 1
-Vehicle: The vehicle type. Largely irrelevant.
+
+Park Lts. (Parking Lights): Enable the parking lights (Angel Eyes on the E39, side markers on all other vehicles). Does not work on the E46, E83, E85 or E86.
 
 
 ## Calling
 * Handsfree: Enable / Disable Calling. Note that this will also disable the connectivity LEDs. Default: On
+
 * Mic Bias: Enable / Disable the microphone D/C bias voltage generator. This should generally be left on at all time. Default: On
+
 * Mic Gain: The gain of the microphone audio. The lower the number, the less sensitive the microphone will be. Default: -23dB
 
 ## UI
 * Menu: Which menus should be defaulted to, the main menu or dashboard.
+
 * Metadata: Display the metadata in the main area, where "Bluetooth" is displayed. Chunked: Scroll in the same manner as FM radio data, Party: Scroll letter by letter, Off: Display "Bluetooth" at all times.
-* Temps: Display the temperatures in the headers in Celsius.
-* Lang: The UI language
+
+* Temps: Display the temperatures in the headers. Possible options are Coolant, Ambient and Oil (Does not work on the E39 M5, E46, E52, E83, E85 or E86). Default: Off
+
+* Dash OBC: Display Temperatures in the Dashboard. Default: Off
+
+* Lang: The UI language. Default: English (EN)
 
 
 ### Notes:
