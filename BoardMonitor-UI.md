@@ -36,11 +36,11 @@ S/N: Serial Number, starting from 1
 * Vol. Rev (Volume in Reverse Management): Automatically Lower the Volume in Reverse Gear. Default: Off
 
 ## Comfort
-*Locks: Lock the doors at 10km/h, 20km/h or do not lock them at all. Default: Off
+* Locks: Lock the doors at 10km/h, 20km/h or do not lock them at all. Default: Off
 
-*Unlock: Unlock the doors when the engine is shut off (Pos 1), or when the key is to be removed (pos 0). Default: Off
+* Unlock: Unlock the doors when the engine is shut off (Pos 1), or when the key is to be removed (pos 0). Default: Off
 
-*Blinkers: Set how many blinks you would like when using one-touch blinkers. Default: 1
+* Blinkers: Set how many blinks you would like when using one-touch blinkers. Default: 1
 
 * Park Lts. (Parking Lights): Enable the parking lights (Angel Eyes on the E39, side markers on all other vehicles). Does not work on the E46, E83, E85 or E86.
 
