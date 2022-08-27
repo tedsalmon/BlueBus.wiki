@@ -1,4 +1,4 @@
-Upgrading the firmware on the device is fairly simple. First, download the firmware upgrade tool, available for [Windows (64-bit only, so no XP)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool.exe),
+Upgrading the firmware on the device is fairly simple. First, download the firmware upgrade tool, available for [Windows (64-bit only, so no XP)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_v_1_3.exe),
 [macOS (64-Bit -- Requires macOS 10.15 or newer)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_macos_v_1_2), and [Linux](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_tool_linux).
 
 # macOS / Linux First Run
