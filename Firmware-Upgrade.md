@@ -7,7 +7,7 @@ will need to use the `Terminal` app to run the the follow command:
 
 ## macOS
 ```
- chmod +x ~/Downloads/BlueBus_Firmware_Tool_macos
+ chmod +x ~/Downloads/BlueBus_Firmware_Tool_macos_v_1_3
 ```
 
 ## Linux
