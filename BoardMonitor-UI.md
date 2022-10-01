@@ -29,7 +29,7 @@ S/N: Serial Number, starting from 1
 * Volume: Set the gain of the BlueBus analog audio. Please note that the higher you go, the more "clipping/distortion" you may experience. 
  Please also note that this does not apply to users making use of the digital audio output on the BlueBus. Default: -10dB
 
-* DSP: If your vehicle is equipped with the DSP Amplifier, select weather to use the digital or analog input (coaxial or six -pin connector). Default: Analog
+* DSP: If your vehicle is equipped with the DSP Amplifier, select weather to use the digital or analog input (coaxial or six-pin connector). Default: Default (Whatever your radio is coded to do)
 
 * Vol. Mgmt. (Automatic Volume Management): Automatically set the phones volume to the recommended level of maximum. Default: Off
 
@@ -48,9 +48,12 @@ S/N: Serial Number, starting from 1
 ## Calling
 * Handsfree: Enable / Disable Calling. Note that this will also disable the connectivity LEDs. Default: On
 
-* Mic Bias: Enable / Disable the microphone D/C bias voltage generator. This should generally be left on at all time. Default: On
-
 * Mic Gain: The gain of the microphone audio. The lower the number, the less sensitive the microphone will be. Default: -23dB
+
+* Vol. Offset: This setting defines how much louder the call audio should be when a call comes in. This is NOT compatible with "Call Mode: TCU". The best way to set this setting is to place a call, then count the number of pushes to the Volume Up button on the Steering wheel to attain the most comfortable volume for the call. That value should be used as the offset.
+
+* Mode: Toggle the use of "TCU" mode, where call audio is piped to the amplifier or radio over the Telephone audio wires, or if it should only use that mode when it cannot use the regular audio path. NOTE: Not available for HW 1.x users because it isn't necessary to toggle it.
+
 
 ## UI
 * Menu: Which menus should be defaulted to, the main menu or dashboard.
@@ -60,6 +63,8 @@ S/N: Serial Number, starting from 1
 * Temps: Display the temperatures in the headers. Possible options are Coolant, Ambient and Oil (Does not work on the E39 M5, E46, E52, E83, E85 or E86). Default: Off
 
 * Dash OBC: Display Temperatures in the Dashboard. Default: Off
+
+* BMBT Off: Select weather or not to have the Monitor shut off automatically after the vehicle reaches 5km/h.
 
 * Lang: The UI language. Default: English (EN)
 
