@@ -1,5 +1,5 @@
 Upgrading the firmware on the device is fairly simple. First, download the firmware upgrade tool, available for [Windows (64-bit only, so no XP)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_v_1_3.exe),
-[macOS (64-Bit -- Requires an Intel Mac running macOS 10.15 or newer)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_macos_v_1_3), and [Linux](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_tool_linux).
+[macOS (64-Bit -- Requires an Intel Mac running macOS 10.15 or newer)](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_Tool_macos_v_1_4), and [Linux](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/BlueBus_Firmware_tool_linux).
 
 # macOS / Linux First Run
 If this is the first time you're running the firmware tool on macOS or Linux, you
@@ -7,7 +7,7 @@ will need to use the `Terminal` app to run the the follow command:
 
 ## macOS
 ```
- chmod +x ~/Downloads/BlueBus_Firmware_Tool_macos_v_1_3
+ chmod +x ~/Downloads/BlueBus_Firmware_Tool_macos_v_1_4
 ```
 
 ## Linux
