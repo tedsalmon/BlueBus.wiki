@@ -21,6 +21,7 @@ Type in the following commands (each terminated with a press of the enter key) t
 
 ```
 set log ibus on
+reboot
 set log bt on
 set log sys on
 ```
@@ -70,6 +71,7 @@ To ensure we are logging all debug info, Type in the following commands:
 set log bt on
 set log sys on
 set log ibus on
+reboot
 ```
 
 It's a good idea to execute the `bt log` command first as the `ibus log` one creates a lot of noise and would make it more difficult to get the second command in.
@@ -115,6 +117,7 @@ To ensure we are logging all debug info, Type in the following commands:
 set log bt on
 set log sys on
 set log ibus on
+reboot
 ```
 
 These are case sensitive and it's a good idea to execute the `bt log` command first as the `ibus log` one creates a lot of noise and would make it more difficult to get the second command in.
