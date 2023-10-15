@@ -8,7 +8,7 @@ Button 2: Toggle Metadata Display / "Ok" / "Edit" button while in a menu
 
 Button 3: Answer Call / End Call while on a call
 
-Button 4: Settings Mode - Use "Ok" button to alter a given setting and save it, and the Arrow keys to scroll through different settings and options.
+Button 4: Settings Mode (See below for details)
 
 Button 5: Shows BT device name (* = connected). Using the arrow keys, you can scroll through the PDL. Hitting the "Ok" button will close the active connection and open one with the selected device.
 
@@ -34,6 +34,20 @@ Left triangle: Previous track
 Right triangle: Next track
 
 ### Settings
+
+## Usage
+
+1. Use the arrow buttons to scroll through the current Settings and their values.
+
+1. To alter a particular setting, press "2" (`"Ok"` Button).
+
+1. Use the arrow buttons to alter the value of the setting until you have the desired value displayed.
+
+1. Press "2" (`"Ok"` Button) to save the currently displayed value for the Setting.
+
+1. Repeat the process for all desired Settings and press "4" again to exit Settings mode.
+
+## Available settings
 
 * Metadata: Display the metadata on the screen. Chunked: Scroll in the same manner as FM radio data, Party: Scroll letter by letter, Off: Display "Bluetooth" at all times.
 
