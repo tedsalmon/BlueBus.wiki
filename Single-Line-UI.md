@@ -78,7 +78,7 @@ Right triangle: Next track
 * Clear Pairings: Clears all previous pairing records on the BlueBus side.
 
 
-### Notes:
+## Notes:
 
 * BlueBus will automatically pause the music source when the radio is turned off
 
