@@ -1,6 +1,6 @@
 ## The CD53, CD54, Multi-Information Radio (Monochrome Nav), Multi-Information Display (MID) and IRIS UI
 
-### CD Selection Buttons:
+## CD Selection Buttons:
 
 Button 1: Play / Pause
 
@@ -33,9 +33,9 @@ Left triangle: Previous track
 
 Right triangle: Next track
 
-### Settings
+## Settings
 
-## Usage
+### Usage
 
 1. Use the arrow buttons to scroll through the current Settings and their values.
 
@@ -47,7 +47,7 @@ Right triangle: Next track
 
 1. Repeat the process for all desired Settings and press "4" again to exit Settings mode.
 
-## Available settings
+### Available settings
 
 * Metadata: Display the metadata on the screen. Chunked: Scroll in the same manner as FM radio data, Party: Scroll letter by letter, Off: Display "Bluetooth" at all times.
 
