@@ -62,6 +62,17 @@ I have done my best to ensure that the table below is accurate for all vehicles,
 | 1   | 5       | Microphone Positive      |
 | 37  | 6       | Telephone Audio Positive |
 
+The same process can be taken with the 26-pin blue SES (Voice Control Module) connector
+
+| TCU | BlueBus | Signal                   |
+|-----|---------|--------------------------|
+| 22  | 1       | Telephone -> Radio Mute  |
+| 8   | 2       | Microphone Negative      |
+| 12  | 3       | Telephone Audio Negative |
+| 19  | 4       | Telephone On             |
+| 9   | 5       | Microphone Positive      |
+| 13  | 6       | Telephone Audio Positive |
+
 Here's what the connector should start to look like as you work your way through the wires:
 
 ![Populated](https://t3ddftw.s3.us-east-2.amazonaws.com/BlueBus/wiki/54_pin_install/10_installed.jpg)
