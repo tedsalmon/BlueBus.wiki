@@ -69,7 +69,7 @@ The same process can be taken with the 26-pin blue SES (Voice Control Module) co
 | 22  | 1       | Telephone -> Radio Mute  |
 | 8   | 2       | Microphone Negative      |
 | 12  | 3       | Telephone Audio Negative |
-| 19  | 4       | Telephone On             |
+| 18  | 4       | Telephone On             |
 | 9   | 5       | Microphone Positive      |
 | 13  | 6       | Telephone Audio Positive |
 
