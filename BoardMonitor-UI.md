@@ -42,7 +42,7 @@ S/N: Serial Number, starting from 1
 
 * Blinkers: Set how many blinks you would like when using one-touch blinkers. Default: 1
 
-* Park Lts. (Parking Lights): Enable the parking lights (Angel Eyes on the E39, side markers on all other vehicles). Does not work on the E46, E83, E85 or E86.
+* Park Lts. (Parking Lights): Enable the parking lights (Angel Eyes on the E39, side markers on all other vehicles). Does not work on the E46, E83, E85 or E86. *NOTE*: This feature may impair your ability to alter the in-vehicle dimmer while it's active.
 
 
 ## Calling
