@@ -4,7 +4,7 @@
 
 Button 1: Play / Pause
 
-Button 2: Toggle Metadata Display / "Ok" / "Edit" button while in a menu
+Button 2: Toggle Metadata Display On & Off, and to OBC Mode / "Ok" / "Edit" button while in a menu
 
 Button 3: Answer Call / End Call while on a call
 
@@ -46,6 +46,10 @@ Right triangle: Next track
 1. Press "2" (`"Ok"` Button) to save the currently displayed value for the Setting.
 
 1. Repeat the process for all desired Settings and press "4" again to exit Settings mode.
+
+### OBC Display
+
+* The OBC display shows you the coolant temperature and true speed (speed of the vehicle without BMWs ~10% optimism) in the units your vehicle is configured for (Fahrenheit, Celsius, MPH or KM/h)
 
 ### Available settings
 
