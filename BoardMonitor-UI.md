@@ -10,7 +10,7 @@ Press and hold the left or right triangle to rewind or fast-forward, if your dev
 
 Preset button 1: Play/Pause
 
-![Display Button](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/dispbutton.jpg) - Enable BlueBus menu. Pressing it again hides the BlueBus menu (and hands the screen to the Carphonics / Video Module, if one is installed).
+![Display Button](https://s3.us-east-2.amazonaws.com/t3ddftw/BlueBus/wiki/dispbutton.jpg) - Enable BlueBus menu. Pressing it again hides the BlueBus menu.
 
 Right knob (press): Select the highlighted menu item. While on the Dashboard, a press returns you to the main menu.
 

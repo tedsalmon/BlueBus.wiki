@@ -93,7 +93,7 @@ The settings list wraps around, so scrolling backwards from the first setting ta
 
 ### OBC Display
 
-* The OBC display shows you the coolant temperature and true speed (speed of the vehicle without BMW's ~10% optimism) in the units your vehicle is configured for (Fahrenheit, Celsius, MPH or KM/h). For example `C:88 S:62`.
+* The OBC display shows you the coolant temperature and true speed (speed of the vehicle without BMW's ~10% offset) in the units your vehicle is configured for (Fahrenheit, Celsius, MPH or KM/h). For example `C:88 S:62`.
 
 * On the MID the display reads `Coolant:88 Speed:62`. If your Light Module reports the oil temperature (Oil does not work on the E39 M5, E46, E52, E83, E85 or E86) the display changes to `C:88 O:95 S:62`.
 
